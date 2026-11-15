@@ -10,8 +10,8 @@ env:
 
 jobs:
   fetch-data:
-    timeout-minutes: 60
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+
     steps:
       - uses: actions/checkout@v3
         with:
@@ -22,7 +22,9 @@ jobs:
       - name: Install dependencies
         run: yarn install
       - name: Install Playwright Browsers
-        run: npx playwright install --with-deps
+        run: |
+          sudo rm -rf /var/lib/apt/lists/*
+          npx playwright install --with-deps chromium
       - name: Run fetcher
         run: yarn data:fetch
       - name: git setting
