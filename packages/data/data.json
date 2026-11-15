@@ -611,25 +611,33 @@
     "start": "202611141300",
     "location": "イオンモール岡山",
     "homeTeam": "okayama",
-    "awayTeam": "km-tokyo"
+    "awayTeam": "km-tokyo",
+    "homeScore": 1,
+    "awayScore": 3
   },
   {
     "start": "202611141400",
     "location": "クレバリーホームアリーナ（鹿屋市）",
     "homeTeam": "np-mallets",
-    "awayTeam": "kyusyu"
+    "awayTeam": "kyusyu",
+    "homeScore": 4,
+    "awayScore": 0
   },
   {
     "start": "202611151300",
     "location": "イオンモール岡山",
     "homeTeam": "okayama",
-    "awayTeam": "kanazawa"
+    "awayTeam": "kanazawa",
+    "homeScore": 3,
+    "awayScore": 1
   },
   {
     "start": "202611151400",
     "location": "クレバリーホームアリーナ（鹿屋市）",
     "homeTeam": "ryukyu",
-    "awayTeam": "shizuoka"
+    "awayTeam": "shizuoka",
+    "homeScore": 2,
+    "awayScore": 0
   },
   {
     "start": "202612101900",
