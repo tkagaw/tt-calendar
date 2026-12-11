@@ -651,7 +651,9 @@
     "start": "202612111900",
     "location": "KBSホール（京都市）",
     "homeTeam": "kyoto",
-    "awayTeam": "red-elf"
+    "awayTeam": "red-elf",
+    "homeScore": 1,
+    "awayScore": 3
   },
   {
     "start": "202612121200",
