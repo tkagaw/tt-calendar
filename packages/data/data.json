@@ -659,19 +659,25 @@
     "start": "202612121200",
     "location": "船橋アリーナ",
     "homeTeam": "km-tokyo",
-    "awayTeam": "shizuoka"
+    "awayTeam": "shizuoka",
+    "homeScore": 4,
+    "awayScore": 0
   },
   {
     "start": "202612121400",
     "location": "アイル・アリーナ ウイング・ハット春日部",
     "homeTeam": "tt-saitama",
-    "awayTeam": "okayama"
+    "awayTeam": "okayama",
+    "homeScore": 3,
+    "awayScore": 2
   },
   {
     "start": "202612121700",
     "location": "船橋アリーナ",
     "homeTeam": "ka-kanagawa",
-    "awayTeam": "np-mallets"
+    "awayTeam": "np-mallets",
+    "homeScore": 3,
+    "awayScore": 2
   },
   {
     "start": "202612131100",
