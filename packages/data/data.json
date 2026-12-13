@@ -683,13 +683,17 @@
     "start": "202612131100",
     "location": "船橋アリーナ",
     "homeTeam": "km-tokyo",
-    "awayTeam": "ryukyu"
+    "awayTeam": "ryukyu",
+    "homeScore": 3,
+    "awayScore": 2
   },
   {
     "start": "202612131400",
     "location": "アイル・アリーナ ウイング・ハット春日部",
     "homeTeam": "tt-saitama",
-    "awayTeam": "kanazawa"
+    "awayTeam": "kanazawa",
+    "homeScore": 1,
+    "awayScore": 0
   },
   {
     "start": "202612131600",
