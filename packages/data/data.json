@@ -692,14 +692,16 @@
     "location": "アイル・アリーナ ウイング・ハット春日部",
     "homeTeam": "tt-saitama",
     "awayTeam": "kanazawa",
-    "homeScore": 1,
-    "awayScore": 0
+    "homeScore": 3,
+    "awayScore": 2
   },
   {
     "start": "202612131600",
     "location": "船橋アリーナ",
     "homeTeam": "ka-kanagawa",
-    "awayTeam": "red-elf"
+    "awayTeam": "red-elf",
+    "homeScore": 1,
+    "awayScore": 3
   },
   {
     "start": "202612181800",
