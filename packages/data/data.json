@@ -707,7 +707,9 @@
     "start": "202612181800",
     "location": "福岡武道館",
     "homeTeam": "red-elf",
-    "awayTeam": "np-mallets"
+    "awayTeam": "np-mallets",
+    "homeScore": 1,
+    "awayScore": 3
   },
   {
     "start": "202612191200",
