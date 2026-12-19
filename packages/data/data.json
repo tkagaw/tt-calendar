@@ -716,30 +716,32 @@
     "location": "敦賀市総合運動公園体育館",
     "homeTeam": "kanazawa",
     "awayTeam": "km-tokyo",
-    "homeScore": 0,
-    "awayScore": 1
+    "homeScore": 1,
+    "awayScore": 3
   },
   {
     "start": "202612191300",
     "location": "笠岡総合体育館",
     "homeTeam": "okayama",
     "awayTeam": "ryukyu",
-    "homeScore": 1,
-    "awayScore": 0
+    "homeScore": 3,
+    "awayScore": 1
   },
   {
     "start": "202612191300",
     "location": "福岡武道館",
     "homeTeam": "red-elf",
     "awayTeam": "top-nagoya",
-    "homeScore": 0,
-    "awayScore": 0
+    "homeScore": 3,
+    "awayScore": 1
   },
   {
     "start": "202612191800",
     "location": "福岡武道館",
     "homeTeam": "kyusyu",
-    "awayTeam": "kyoto"
+    "awayTeam": "kyoto",
+    "homeScore": 3,
+    "awayScore": 1
   },
   {
     "start": "202612201200",
