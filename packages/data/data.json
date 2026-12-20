@@ -747,19 +747,25 @@
     "start": "202612201200",
     "location": "福岡武道館",
     "homeTeam": "kyusyu",
-    "awayTeam": "ka-kanagawa"
+    "awayTeam": "ka-kanagawa",
+    "homeScore": 2,
+    "awayScore": 0
   },
   {
     "start": "202612201200",
     "location": "笠岡総合体育館",
     "homeTeam": "okayama",
-    "awayTeam": "tt-saitama"
+    "awayTeam": "tt-saitama",
+    "homeScore": 1,
+    "awayScore": 1
   },
   {
     "start": "202612201200",
     "location": "敦賀市総合運動公園体育館",
     "homeTeam": "kanazawa",
-    "awayTeam": "shizuoka"
+    "awayTeam": "shizuoka",
+    "homeScore": 2,
+    "awayScore": 0
   },
   {
     "start": "202612231800",
