@@ -771,7 +771,9 @@
     "start": "202612231800",
     "location": "代々木第二体育館（渋谷区）",
     "homeTeam": "red-elf",
-    "awayTeam": "kyusyu"
+    "awayTeam": "kyusyu",
+    "homeScore": 4,
+    "awayScore": 0
   },
   {
     "start": "202612241800",
