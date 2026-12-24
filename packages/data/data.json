@@ -779,7 +779,9 @@
     "start": "202612241800",
     "location": "代々木第二体育館（渋谷区）",
     "homeTeam": "red-elf",
-    "awayTeam": "ka-kanagawa"
+    "awayTeam": "ka-kanagawa",
+    "homeScore": 1,
+    "awayScore": 0
   },
   {
     "start": "202701091200",
